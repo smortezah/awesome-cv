@@ -37,6 +37,7 @@ I maintain [NeatCV](https://github.com/smortezah/neatcv). It is listed below in 
 
 - [ApplyKit](https://applykit-beryl.vercel.app) - AI resume tailoring, cover letter, and interview prep built from your actual background, grounded in Gemini.
 - [CandidThread NZ CV Template](https://candidthread.com/resume-templates/nz-cv-template) - CV template and example with a browser preview in the New Zealand A4 format.
+- [CareerBldr](https://careerbldr.com) - AI resume and cover letter builder that tailors your resume to each job description. Paid (3-day free trial).
 - [CVDash](https://cvdash.web.app) - AI resume builder with real-time ATS scoring, AI bullet-point writer, and recruiter-approved templates.
 - [FreeAICV](https://www.freeaicv.me) - AI resume builder with 30 ATS-friendly templates, Google XYZ bullet optimizer, and instant vector PDF exports.
 - [FrontendAtlas CV Linter](https://frontendatlas.com/tools/cv) - Frontend-focused CV checker with ATS-style scoring, keyword coverage, readability warnings, and prioritized fixes.
