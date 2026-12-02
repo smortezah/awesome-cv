@@ -80,6 +80,7 @@ I maintain [NeatCV](https://github.com/smortezah/neatcv). It is listed below in 
 
 ### Markdown
 
+- [ats-resume-templates](https://github.com/poetsc/ats-resume-templates) - Single-column ATS resume templates in Markdown, Word, and plain text with parser checklists.
 - [nimo-markdown-cv](https://github.com/wodeni/nimo-markdown-cv) - Maintain your CV in Markdown and render it from source.
 - [Resumx](https://github.com/resumx/resumx) - Markdown resume renderer with automatic page fitting and print-focused output.
 
