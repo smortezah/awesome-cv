@@ -54,6 +54,7 @@ I maintain [NeatCV](https://github.com/smortezah/neatcv). It is listed below in 
 - [ResumeInvited](https://resumeinvited.com/) - Browser-based resume builder with live preview, local drafts, and free PDF or editable Word exports without sign-up.
 - [ResumeOrbitz](https://resumeorbitz.com) - Resume builder with AI-generated content, ATS score checker, and 150+ templates.
 - [SmartJobTools ATS Resume Checker](https://smartjobtools.blogspot.com/p/resume-analyzer.html) - Free resume checker that scores a PDF or DOCX resume out of 100 against a job description and lists keyword gaps and prioritized fixes.
+- [Web by Saad Resume Builder](https://webbysaad.com/free-resume-builder/) - Free browser-based resume builder with eight templates, live preview, and PDF export, with no sign-up or watermark.
 - [WhizCV](https://whizcv.com) - Freemium CV and cover letter builder in 14 languages with PDF/DOCX export and interview prep.
 
 ### JavaScript/TypeScript
