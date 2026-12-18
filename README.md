@@ -55,6 +55,7 @@ I maintain [NeatCV](https://github.com/smortezah/neatcv). It is listed below in 
 - [ResumeOrbitz](https://resumeorbitz.com) - Resume builder with AI-generated content, ATS score checker, and 150+ templates.
 - [SmartJobTools ATS Resume Checker](https://smartjobtools.blogspot.com/p/resume-analyzer.html) - Free resume checker that scores a PDF or DOCX resume out of 100 against a job description and lists keyword gaps and prioritized fixes.
 - [WhizCV](https://whizcv.com) - Freemium CV and cover letter builder in 14 languages with PDF/DOCX export and interview prep.
+- [mon-cv-ia.fr](https://mon-cv-ia.fr/) - Freemium French-language web tool that reviews a CV sentence by sentence, tailors it to a job posting with accept/reject on each change, shows a keyword comparison, and exports an ATS-readable PDF from PDF, Word or pasted text.
 
 ### JavaScript/TypeScript
 
