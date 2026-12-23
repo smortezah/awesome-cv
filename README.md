@@ -35,6 +35,7 @@ I maintain [NeatCV](https://github.com/smortezah/neatcv). It is listed below in 
 
 ### Drag-and-drop
 
+- [1ClickJob](https://1clickjob.io) - Freemium tool that writes a CV for each job you apply to from your existing experience.
 - [ApplyKit](https://applykit-beryl.vercel.app) - AI resume tailoring, cover letter, and interview prep built from your actual background, grounded in Gemini.
 - [CandidThread NZ CV Template](https://candidthread.com/resume-templates/nz-cv-template) - CV template and example with a browser preview in the New Zealand A4 format.
 - [CVDash](https://cvdash.web.app) - AI resume builder with real-time ATS scoring, AI bullet-point writer, and recruiter-approved templates.
